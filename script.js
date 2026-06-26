@@ -1,5 +1,3 @@
-/* MarketPulse — Live US Stock Market Dashboard */
-
 const INDICES = [
   { symbol: "^GSPC", name: "S&P 500" },
   { symbol: "^DJI", name: "Dow Jones" },
